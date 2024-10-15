@@ -23,8 +23,8 @@ Welcome to the intels-events wiki!
 * Project Part 2:
     - Link to Backlog: https://github.com/orgs/CMPUT301F24intels/projects/4
     - Link to CRC card: https://github.com/CMPUT301F24intels/intels-events/wiki/Project-2-%E2%80%90-CRC-Cards
-    - Link to Storyboard And UI: https://github.com/CMPUT301F24intels/intels-events/wiki/Project-Part-2-%E2%80%90-User-Interface-and- 
-      Storyboard
+    - Link to Storyboard And UI: [https://github.com/CMPUT301F24intels/intels-events/wiki/Project-Part-2-%E2%80%90-User-Interface-and- 
+      Storyboard](https://github.com/CMPUT301F24intels/intels-events/wiki/Project-Part-2-%E2%80%90-User-Interface-and-Storyboard)
 
 
 * Project Part 3:
