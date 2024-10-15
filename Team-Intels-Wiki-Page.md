@@ -1,0 +1,29 @@
+Welcome to the intels-events wiki!
+
+# **Group Members:**
+
+| **Github Username**|        **CCID**       |
+|--------------------|-----------------------|
+| iuc2003            | Aayushi Shah          |
+| janan-p            | Janan Panchal         |
+| dhanshri205        | Dhanshri Patel        |
+| katrina100         | Katrina Alejo         |
+| het-patell         | Het Patel             |
+| kaswani3011        | Kanishka Aswani       |
+
+# Meetings
+  - [Meeting 1](https://github.com/CMPUT301F24intels/intels-events/wiki/Meeting-1)
+
+# Project Milestones
+
+* Project Part 1:
+    - https://github.com/CMPUT301F24intels/intels-events/blob/main/doc/team.txt
+
+* Project Part 2:
+    - Link to Backlog: https://github.com/orgs/CMPUT301F24intels/projects/4
+    - Link to CRC card: 
+    - Link to Storyboard: 
+
+* Project Part 3:
+
+* Project Part 4:
