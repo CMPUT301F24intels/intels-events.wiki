@@ -23,7 +23,7 @@ Welcome to the intels-events wiki!
 * Project Part 2:
     - Link to Backlog: https://github.com/orgs/CMPUT301F24intels/projects/4
     - Link to CRC card: 
-    - Link to Storyboard: https://www.figma.com/design/mFASiJ9SrNJqaDZ6hQYtXx/FIgma-mobile-Design?node-id=0-1&t=QHSUEkQuhzBfKXDr-1
+    - Link to Storyboard And UI: https://www.figma.com/design/mFASiJ9SrNJqaDZ6hQYtXx/FIgma-mobile-Design?node-id=0-1&t=QHSUEkQuhzBfKXDr-1
 
 * Project Part 3:
 
