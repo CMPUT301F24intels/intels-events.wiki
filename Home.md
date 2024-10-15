@@ -27,12 +27,11 @@ Welcome to the intels-events wiki!
 
 **STORYBOARD**
 
-![Group 1000000822 (1)](https://github.com/user-attachments/assets/5631bf89-3d76-4c78-8474-ab2bbfd0e32d)
+![Group 1000000828](https://github.com/user-attachments/assets/54c5a0b8-5901-4dbc-bc6a-143d7d0afa76)
 
 **USER INTERFACE**
 
-![Group 1000000823](https://github.com/user-attachments/assets/d75a4066-ff05-4053-bc42-13f9e31b08a2)
-
+![Group 1000000829](https://github.com/user-attachments/assets/429bced6-4d63-42f3-87b4-8559f0a82ac8)
 
 
 * Project Part 3:
