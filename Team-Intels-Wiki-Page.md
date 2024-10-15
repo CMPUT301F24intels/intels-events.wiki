@@ -1,10 +1,12 @@
 Welcome to the intels-events wiki!
 
-Group Members:
-* Aayushi Shah - iuc2003
-* Janan Panchal - janan-p
-* Dhanshri Patel - dhanshri205
-* Katrina Alejo - katrina100
-* Het Patel - het-patell
-* Kanishka Aswani - kaswani3011
+**Group Members:**
 
+| Github Username|         CCID          |
+|----------------|-----------------------|
+| [iuc2003]      | Aayushi Shah          |
+| janan-p        | Janan Panchal         |
+| dhanshri205    | Dhanshri Patel        |
+| katrina100     | Katrina Alejo         |
+| het-patell     | Het Patel             |
+| kaswani3011    | Kanishka Aswani       |
