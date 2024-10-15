@@ -14,6 +14,7 @@ Welcome to the intels-events wiki!
 # Meetings
   - [Meeting 1](https://github.com/CMPUT301F24intels/intels-events/wiki/Meeting-1)
   - [Meeting 2](https://github.com/CMPUT301F24intels/intels-events/wiki/Meeting-2)
+  - [Meeting 3](https://github.com/CMPUT301F24intels/intels-events/wiki/Meeting-3-%E2%80%90-October-10)
 
 # Project Milestones
 
@@ -21,10 +22,9 @@ Welcome to the intels-events wiki!
     - https://github.com/CMPUT301F24intels/intels-events/blob/main/doc/team.txt
 
 * Project Part 2:
-    - Link to Backlog: https://github.com/orgs/CMPUT301F24intels/projects/4
-    - Link to CRC card: https://github.com/CMPUT301F24intels/intels-events/wiki/Project-2-%E2%80%90-CRC-Cards
-    - Link to Storyboard And UI: [https://github.com/CMPUT301F24intels/intels-events/wiki/Project-Part-2-%E2%80%90-User-Interface-and- 
-      Storyboard](https://github.com/CMPUT301F24intels/intels-events/wiki/Project-Part-2-%E2%80%90-User-Interface-and-Storyboard)
+    - [Link to Backlog](https://github.com/orgs/CMPUT301F24intels/projects/4)
+    - [Link to CRC card](https://github.com/CMPUT301F24intels/intels-events/wiki/Project-2-%E2%80%90-CRC-Cards)
+    - [Link to Storyboard And UI](https://github.com/CMPUT301F24intels/intels-events/wiki/Project-Part-2-%E2%80%90-User-Interface-and-Storyboard)
 
 
 * Project Part 3:
