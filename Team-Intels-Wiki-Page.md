@@ -12,7 +12,7 @@ Welcome to the intels-events wiki!
 | kaswani3011        | Kanishka Aswani       |
 
 # Meetings
-  - [Meeting 1](https://github.com/CMPUT301F22T02/well-fed/wiki#meetings)
+  - [Meeting 1](https://github.com/CMPUT301F24intels/intels-events/wiki/Meeting-1)
 
 # Project Milestones
 
