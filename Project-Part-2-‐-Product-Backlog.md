@@ -19,5 +19,9 @@ https://github.com/orgs/CMPUT301F24intels/projects/4
 ![image](https://github.com/user-attachments/assets/4370aa85-fe5c-411d-b148-ee322cd2e7de)
 ![image](https://github.com/user-attachments/assets/4dd4fc18-69b7-4359-91cf-af36cc7b5bf9)
 ![image](https://github.com/user-attachments/assets/51d5663f-f51e-4f8a-b678-3886bd2fd50e)
+![image](https://github.com/user-attachments/assets/181087ed-ec3f-47e9-b6bd-0089bb1ba9ad)
+![image](https://github.com/user-attachments/assets/dedc8d7b-08e9-44c4-bba5-dfa6be534ade)
+![image](https://github.com/user-attachments/assets/1fc55253-4bb5-46e0-8e13-cd0e194fcaab)
+![image](https://github.com/user-attachments/assets/c4cec896-e770-4eea-917a-2ea044795652)
 
 
