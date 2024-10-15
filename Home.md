@@ -2,7 +2,7 @@ Welcome to the intels-events wiki!
 
 # **Group Members:**
 
-| **Github Username**|        **CCID**       |
+| **Github Username**|        **Name**       |
 |--------------------|-----------------------|
 | iuc2003            | Aayushi Shah          |
 | janan-p            | Janan Panchal         |
