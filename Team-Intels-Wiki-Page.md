@@ -11,6 +11,9 @@ Welcome to the intels-events wiki!
 | het-patell         | Het Patel             |
 | kaswani3011        | Kanishka Aswani       |
 
+# Meetings
+  - [Meeting 1](https://github.com/CMPUT301F22T02/well-fed/wiki#meetings)
+
 # Project Milestones
 
 * Project Part 1:
