@@ -15,7 +15,7 @@
    - Update the "View Waitlist" page
       - Have three buttons for Organizer View: Cancelled, Rejected, and All Entrants
    - Update the "Manage Events" page
-      - Add button, delete button required but should still have
+      - Add button, delete button not required but should still have
       - Move Draw, Map, and Edit buttons to the "Event Details" view for after an event is chosen for view (FAB)
       - Can upload poster from gallery or camera (for final checkpoint)
 
