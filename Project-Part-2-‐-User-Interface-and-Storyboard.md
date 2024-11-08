@@ -2,9 +2,11 @@ Link to Storyboard And UI: https://www.figma.com/design/mFASiJ9SrNJqaDZ6hQYtXx/F
 
 **STORYBOARD**
 
-![Group 1000000830](https://github.com/user-attachments/assets/9285a320-ab6b-4df8-9932-70c3532a9e54)
+![Group 1000000824](https://github.com/user-attachments/assets/e1431a64-705b-463b-8527-510e8c2677f9)
+
 
 **USER INTERFACE**
 
-![Group 1000000831 (1)](https://github.com/user-attachments/assets/321a3912-0f40-444f-b67c-c06f70c4f72f)
+![Group 1000000825](https://github.com/user-attachments/assets/0763a93d-b5b1-4f89-9957-45e94ce16bc4)
+
 
