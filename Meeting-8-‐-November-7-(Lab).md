@@ -7,9 +7,9 @@
    - [x] Het
 
 # Summary
-   - Went over number of commits per person
-   - Showed how many user stories we are done by demonstrating on our app
-   - Got feedback for what to fix up for part 3
+  - Reviewed and discussed the number of commits contributed by each team member.
+  - Demonstrated the completion of user stories by showcasing functionality within our application.
+  - Received constructive feedback on improvements to implement for Part 3 of the project.
 
 
 # Sprint Planning and Review
