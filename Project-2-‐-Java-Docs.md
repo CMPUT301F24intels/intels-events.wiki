@@ -1,1 +1,0 @@
-[JavaDocs](file:///Users/Janan1/AndroidStudioProjects/intelsapp/app/com/example/intels_app/package-summary.html)
