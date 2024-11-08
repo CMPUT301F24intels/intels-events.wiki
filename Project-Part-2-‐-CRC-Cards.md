@@ -1,3 +1,4 @@
 [Project2CRCCards.pdf](https://github.com/user-attachments/files/17383228/Project2CRCCards.pdf)
-![image](https://github.com/user-attachments/assets/ca424fa0-e279-42b8-8d08-9a9409739372)
-![image](https://github.com/user-attachments/assets/5671c246-d800-4eb2-855e-1b77384a488d)
+![1](https://github.com/user-attachments/assets/585b141f-47e4-40e2-9b66-091cc51a1a4f)
+![2](https://github.com/user-attachments/assets/7c3e6ede-185d-42e1-a393-4afeb9b498bf)
+![3](https://github.com/user-attachments/assets/528033a8-5abf-45a9-9421-12e6fdbf9b6f)
