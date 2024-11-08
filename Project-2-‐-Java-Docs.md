@@ -1,1 +1,1 @@
-[#Summary](file:///Users/Janan1/Downloads/com/example/intels_app/package-summary.html)
+file:///Users/Janan1/Downloads/com/example/intels_app/package-summary.html
