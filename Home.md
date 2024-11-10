@@ -31,5 +31,6 @@ Welcome to the intels-events wiki!
     - [Meeting 6](https://github.com/CMPUT301F24intels/intels-events/wiki/Meeting-6-%E2%80%90-October-24-(Lab))
     - [Meeting 7](https://github.com/CMPUT301F24intels/intels-events/wiki/Meeting-7-%E2%80%90-October-31-(Lab))
     - [Meeting 8](https://github.com/CMPUT301F24intels/intels-events/wiki/Meeting-8-%E2%80%90-November-7-(Lab))
+    - [UML Diagram](https://github.com/CMPUT301F24intels/intels-events/wiki/UML-Diagram)
 
 * Project Part 4:
