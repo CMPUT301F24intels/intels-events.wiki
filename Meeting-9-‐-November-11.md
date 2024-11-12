@@ -6,4 +6,5 @@
    - [x] Kanishka
    - [x] Het
 
-# Summary 
+# Summary
+   - Went over whats left for project part 4 and split up the work between group members
