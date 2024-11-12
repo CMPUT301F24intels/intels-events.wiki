@@ -7,7 +7,7 @@
    - [x] Het
 
 # Summary
-   - Went over whats left for project part 4 and split up the work between group members
+   - Reviewed the remaining tasks for project Part 4 and allocated responsibilities among group members.
 
 # Sprint Planning and Review
    - Aayushi
