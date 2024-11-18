@@ -7,13 +7,15 @@
    - [x] Het
 
 # Summary
-   - Reviewed the remaining tasks for project Part 4 and allocated responsibilities among group members.
+   - Reviewed the remaining tasks for project Part 4 and allocated responsibilities among group members by splitting up the remaining user stories and tasks for the final checkpoint.
 
 # Sprint Planning and Review
    - Aayushi
       - TODO
    - Janan
-      - TODO
+      - Complete User Story 02.04.02 (update event poster)
+      - Complete User Story 03.03.01 (remove images as an admin)
+      - Implement the edit button in Manage Events > Select an Event
    - Dhanshri
       - TODO
    - Het
