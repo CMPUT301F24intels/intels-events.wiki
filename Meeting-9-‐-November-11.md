@@ -13,9 +13,10 @@
    - Aayushi
       - TODO
    - Janan
-      [X] Complete User Story 02.04.02 (update event poster)
-      [] Complete User Story 03.03.01 (remove images as an admin)
-      [X] Implement the edit button in Manage Events > Select an Event
+      - [X] Complete User Story 02.04.02 (update event poster)
+      - [] Complete User Story 03.03.01 (remove images as an admin)
+      - [X] Implement the edit button in Manage Events > Select an Event
+      - [X] Fix deleting associated images from storage when deleting event
    - Dhanshri
       - TODO
    - Het
