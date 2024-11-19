@@ -13,9 +13,9 @@
    - Aayushi
       - TODO
    - Janan
-      - Complete User Story 02.04.02 (update event poster)
-      - Complete User Story 03.03.01 (remove images as an admin)
-      - Implement the edit button in Manage Events > Select an Event
+      [X] Complete User Story 02.04.02 (update event poster)
+      [] Complete User Story 03.03.01 (remove images as an admin)
+      [X] Implement the edit button in Manage Events > Select an Event
    - Dhanshri
       - TODO
    - Het
