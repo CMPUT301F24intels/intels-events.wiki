@@ -18,7 +18,12 @@
       - [X] Implement the edit button in Manage Events > Select an Event
       - [X] Fix deleting associated images from storage when deleting event
    - Dhanshri
-      - TODO
+      - [x] Show admin profile details when they select an entrant
+      - [x] Entrant can edit their following information:
+          - Name
+          - Email
+          - Phone Number
+      - [x] User can add/update profile picture for personalized experience
    - Het
       - TODO
    - Katrina
