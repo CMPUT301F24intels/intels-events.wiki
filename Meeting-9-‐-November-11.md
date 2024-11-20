@@ -24,6 +24,7 @@
           - Email
           - Phone Number
       - [x] User can add/update profile picture for personalized experience
+      - All changes reflected on database
    - Het
       - TODO
    - Katrina
