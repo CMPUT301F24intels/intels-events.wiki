@@ -25,6 +25,7 @@
       - [X] Implement the edit button in Manage Events > Select an Event
       - [X] Fix deleting associated images from storage when deleting event
       - [X] Add facility tab in "Manage App" where admin can view all facility and click on a facility to view its details
+      - [X] Add confirmation dialogs to confirm delete where applicable
 
    - Dhanshri
       - [x] Show admin profile details when they select an entrant
