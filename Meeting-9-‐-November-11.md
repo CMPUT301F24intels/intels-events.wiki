@@ -14,6 +14,8 @@
       - [X] Complete User Story 01.01.02 (leave waitlist)
         - Only deleted locally make sure it deletes/updates from the Firebase as well
       - [] Complete User Story 02.05.01 (organizer sends notification to selected entrants)
+      - [X] Make sure notifications are sent based on deviceId, entrants should ONLY be able to 
+           see notifications specific to them and not other entrants/organizers etc. 
 
    - Janan
       - [X] Complete User Story 02.04.02 (update event poster)
