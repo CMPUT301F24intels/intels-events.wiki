@@ -26,6 +26,7 @@
       - [X] Fix deleting associated images from storage when deleting event
       - [X] Add facility tab in "Manage App" where admin can view all facility and click on a facility to view its details
       - [X] Add confirmation dialogs to confirm delete where applicable
+      - [X] Go through all xml files to ensure consistency in fonts, font sizes, button sizes, and placement of UI elements
 
    - Dhanshri
       - [x] Show admin profile details when they select an entrant
