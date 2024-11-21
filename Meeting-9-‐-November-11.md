@@ -17,9 +17,14 @@
 
    - Janan
       - [X] Complete User Story 02.04.02 (update event poster)
-      - [] Complete User Story 03.03.01 (remove images as an admin)
+            - Can replace event poster in UI, storage, and Firestore
+      - [X] Complete User Story 03.03.01 (remove images as an admin)
+            - The button to remove an image will only appear if there is an image to remove
+      - [X] Under edit event details, the current QR code can be replaced in the UI view, storage, and Firestore
       - [X] Implement the edit button in Manage Events > Select an Event
       - [X] Fix deleting associated images from storage when deleting event
+      - [X] Add facility tab in "Manage App" where admin can view all facility and click on a facility to view its details
+
    - Dhanshri
       - [x] Show admin profile details when they select an entrant
       - [x] Entrant can edit their following information:
