@@ -11,7 +11,10 @@
 
 # Sprint Planning and Review
    - Aayushi
-      - TODO
+      - [X] Complete User Story 01.01.02 (leave waitlist)
+        - Only deleted locally make sure it deletes/updates from the Firebase as well
+      - [] Complete User Story 02.05.01 (organizer sends notification to selected entrants)
+
    - Janan
       - [X] Complete User Story 02.04.02 (update event poster)
       - [] Complete User Story 03.03.01 (remove images as an admin)
