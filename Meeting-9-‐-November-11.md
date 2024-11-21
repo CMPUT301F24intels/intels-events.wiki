@@ -20,6 +20,7 @@
             - Can replace event poster in UI, storage, and Firestore
       - [X] Complete User Story 03.03.01 (remove images as an admin)
             - The button to remove an image will only appear if there is an image to remove
+      - [X] Complete User Story 01.08.01 (warn entrants before joining an event that requires geolocation) 
       - [X] Under edit event details, the current QR code can be replaced in the UI view, storage, and Firestore
       - [X] Implement the edit button in Manage Events > Select an Event
       - [X] Fix deleting associated images from storage when deleting event
