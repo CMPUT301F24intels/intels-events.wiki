@@ -38,9 +38,18 @@
           - Phone Number
       - [x] User can add/update profile picture for personalized experience
       - [x] All changes reflected on database
-   - Het
-      - TODO
+
    - Katrina
+      - [x] Complete User Story 02.06.04(cancel entrants that did not sign up for the event)
+          - Put a Delete button on each profile in cancelled list when click it will delete the profile locally and firebase
+      - [x] Complete User Story 02.07.03(organizer send a notification to all cancelled entrants)
+          - Send view in notification tab but need to fix as entrant can see the other entrant notification also
+      - [x] Fix the User Story 02.06.03 (final list of entrants who enrolled for the event)
+          - In final list page entrant it will show the profile of entrant who accepted to join the specific event in notification tab
+      - [x] Fix the User Story 02.06.02 (see a list of all the cancelled entrants)
+          - In cancel list page it will show the profile of entrant who declined to join the specific event in notification tab
+
+   - Het
       - TODO
    - Kanishka
       - TODO
