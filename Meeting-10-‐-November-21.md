@@ -10,3 +10,47 @@
    - Did a practice demo with TA
 
 # Sprint Planning: Tasks for everyone to complete between Project Part 3 and 4
+   - Aayushi
+      - [X] Complete User Story 01.01.02 (leave waitlist)
+        - Only deleted locally make sure it deletes/updates from the Firebase as well
+      - [X] Complete User Story 02.05.01 (organizer sends notification to selected entrants)
+      - [X] Make sure notifications are sent based on deviceId, entrants should ONLY be able to 
+           see notifications specific to them and not other entrants/organizers etc. 
+
+   - Janan
+      - [X] Complete User Story 02.04.02 (update event poster)
+            - Can replace event poster in UI, storage, and Firestore
+      - [X] Complete User Story 03.03.01 (remove images as an admin)
+            - The button to remove an image will only appear if there is an image to remove
+      - [X] Complete User Story 01.08.01 (warn entrants before joining an event that requires geolocation) 
+      - [X] Under edit event details, the current QR code can be replaced in the UI view, storage, and Firestore
+      - [X] Implement the edit button in Manage Events > Select an Event
+      - [X] Fix deleting associated images from storage when deleting event
+      - [X] Add facility tab in "Manage App" where admin can view all facility and click on a facility to view its details
+      - [X] Add confirmation dialogs to confirm delete where applicable
+      - [X] Go through all xml files to ensure consistency in fonts, font sizes, button sizes, and placement of UI elements
+
+   - Dhanshri
+      - [x] Show admin profile details when they select an entrant
+      - [x] Entrant can edit their following information:
+          - Name
+          - Email
+          - Phone Number
+      - [x] User can add/update profile picture for personalized experience
+      - [x] All changes reflected on database
+
+   - Katrina
+      - [x] Complete User Story 02.06.04(cancel entrants that did not sign up for the event)
+          - Put a Delete button on each profile in cancelled list when click it will delete the profile locally and firebase
+      - [x] Complete User Story 02.07.03(organizer send a notification to all cancelled entrants)
+          - Send view in notification tab but need to fix as entrant can see the other entrant notification also
+      - [x] Fix the User Story 02.06.03 (final list of entrants who enrolled for the event)
+          - In final list page entrant it will show the profile of entrant who accepted to join the specific event in notification tab
+      - [x] Fix the User Story 02.06.02 (see a list of all the cancelled entrants)
+          - In cancel list page it will show the profile of entrant who declined to join the specific event in notification tab
+
+   - Het
+      - Worked On storyboard and UI, Polished Completed User stories and started user story of removing hash data from firebase.
+
+   - Kanishka
+      - Worked on Uml and started working on the user story "the admin can browse images(posters,profiles and all).
