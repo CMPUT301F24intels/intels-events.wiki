@@ -50,6 +50,6 @@
           - In cancel list page it will show the profile of entrant who declined to join the specific event in notification tab
 
    - Het
-      - TODO
+      - Worked On storyboard and UI, Polished Completed User stories and started user story of removing hash data from firebase.
    - Kanishka
-      - TODO
+      - Worked on Uml and started working on the user story "the admin can browse images(posters,profiles and all).
