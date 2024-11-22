@@ -1,7 +1,7 @@
 # Attendance
    - [x] Dhanshri
-   - [] Aayushi
+   - [x] Aayushi
    - [x] Janan
-   - [x] Katrina
+   - [x] Katrina (Online)
    - [x] Kanishka
    - [x] Het
