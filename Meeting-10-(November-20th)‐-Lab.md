@@ -1,3 +1,0 @@
-Attendance: 
-
-Sprint Plan:
