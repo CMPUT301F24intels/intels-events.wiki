@@ -16,6 +16,18 @@
       - [X] Complete User Story 02.05.01 (organizer sends notification to selected entrants)
       - [X] Make sure notifications are sent based on deviceId, entrants should ONLY be able to 
            see notifications specific to them and not other entrants/organizers etc. 
+      - [] Entrant leaving waitlist button needs to change from trash can to minus sign, or 
+           something more meaningful (TA feedback)
+      - [] Lottery list generated needs to have just names and remove the username (TA feedback)
+      - [] If user declines to sign up, require another chance to be selected in the redraw. (US 01.05.01)
+      - [] Opting out of receiving notifications based on preference set when creating profile, can edit
+           in edit profile settings. (US 01.04.03)
+      - [] Set notifications up in the android phone as well, basic notifications that direct back to 
+           notifications activity in app. (Forums update)
+      - [] When entrant joins a waitlist for the first time, ask them to set up their profile and link
+           to device ID and never ask them for their information again. Remove the join as guest functionality. 
+      - [] Ensure profile pictures are also updated when users are added to each list
+
 
    - Janan
       - [X] Complete User Story 02.04.02 (update event poster)
