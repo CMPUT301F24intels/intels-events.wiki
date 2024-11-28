@@ -48,12 +48,12 @@
       - [X] Move Create Facility page to when "Manage Events" is clicked for first time
       -⁠ [X] ⁠When you add an event, all fields must be mandatory
       - [X] Make all fields for facility mandatory except image 
-      - [] ⁠Remove toggle for notif pref from event creation 
+      - [X] ⁠Remove toggle for notif pref from event creation 
       - [] When facility is deleted by admin, the corresponding events for that facility need to also automatically be deleted 
       - [] Event poster needs to be bigger for entrants to see
       - [] Profile deletion from admin does not work correctly due to profile document id saved as deviceID
       - [] Profile deletion does not result in deleting profile picture from storage 
-      - [] Change all toggle switches background to transparent 
+      - [X] Change all toggle switches background to transparent 
 
 
    - Dhanshri
