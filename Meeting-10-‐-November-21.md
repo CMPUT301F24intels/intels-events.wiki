@@ -92,3 +92,4 @@
       - Worked on Uml and started working on the user story "the admin can browse images(posters, profiles and all).
       - [] Geolocation should be per entrant and tie it to waitlisted_entrants maybe
       - [] Image browser for profile picture is cut off
+      - [] When deleting images from image browser in Admin, the image is removed from storage, but the link to the image does not become NULL in event/profile/facility details in FireStore
