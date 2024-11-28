@@ -67,6 +67,7 @@
       - [x] Take a photo in create profile did not work
       - [x] Phone number should be optional when signing up/creating profile
       - [x] In edit profile, profile picture is too small 
+      - [] Add back button to Create Facility and Create Profile (if needed)
 
 
    - Katrina
