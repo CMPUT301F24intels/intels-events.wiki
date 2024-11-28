@@ -64,9 +64,9 @@
           - Phone Number
       - [x] User can add/update profile picture for personalized experience
       - [x] All changes reflected on database
-      - [] Take a photo in create profile did not work
+      - [x] Take a photo in create profile did not work
       - [] Phone number should be optional when signing up/creating profile
-      - [] In edit profile, pfp is too small 
+      - [x] In edit profile, profile picture is too small 
 
 
    - Katrina
