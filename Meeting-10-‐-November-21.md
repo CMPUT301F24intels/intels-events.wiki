@@ -27,6 +27,9 @@
       - [] When entrant joins a waitlist for the first time, ask them to set up their profile and link
            to device ID and never ask them for their information again. Remove the join as guest functionality. 
       - [] Ensure profile pictures are also updated when users are added to each list
+      - [] Entrant in waitlist, if you choose false in edit profile, it still sends notifications 
+      - [] Lottery list needs a delete functionality for cancelling entrants that did not sign up for the event 
+      - [] Check all code for notification sending (BASED ON DEVICE ID)
 
 
    - Janan
@@ -43,7 +46,15 @@
       - [X] Go through all xml files to ensure consistency in fonts, font sizes, button sizes, and placement of UI elements
       - [X] Fix event and facility deletion not working
       - [X] Move Create Facility page to when "Manage Events" is clicked for first time
-      - [] Change date and time to calendar view
+      -⁠ [] ⁠When you add an event, all fields must be mandatory
+      - [] Make all fields for facility mandatory except image 
+      - [] ⁠Remove toggle for note pref from event creation (what does it do?) 
+      - [] When facility is deleted by admin, the corresponding events for that facility need to also automatically be deleted 
+      - [] Event poster needs to be bigger for entrants to see
+      - [] Profile deletion from admin does not work correctly due to profile document id saved as deviceID
+      - [] Profile deletion does not result in deleting profile picture from storage 
+      - [] Change all toggle switches background to transparent 
+
 
    - Dhanshri
       - [x] Show admin profile details when they select an entrant
@@ -53,6 +64,10 @@
           - Phone Number
       - [x] User can add/update profile picture for personalized experience
       - [x] All changes reflected on database
+      - [] Take a photo in create profile did not work
+      - [] Phone number should be optional when signing up/ creating profile
+      - [] In edit profile, pfp is too small 
+
 
    - Katrina
       - [x] Complete User Story 02.06.04(cancel entrants that did not sign up for the event)
@@ -63,9 +78,17 @@
           - In final list page entrant it will show the profile of entrant who accepted to join the specific event in notification tab
       - [x] Fix the User Story 02.06.02 (see a list of all the cancelled entrants)
           - In cancel list page it will show the profile of entrant who declined to join the specific event in notification tab
+      - [] Date/time for event creation needs to be chosen from calendar
+      - [] Remove the chair from lottery success screen to something more standard 
+
 
    - Het
       - Worked On storyboard and UI, Polished Completed User stories and started user story of removing hash data from firebase.
+      - [] Search bar needs to work 
+      - [] User story 02.03.01 (check project problem description, about optionally limiting number of entrants who can join waitlist)
+
 
    - Kanishka
       - Worked on Uml and started working on the user story "the admin can browse images(posters,profiles and all).
+      - [] Geolocation should be per entrant and tie it to waitlisted_entrants maybe
+      - [] Image browser for profile picture is cut off
