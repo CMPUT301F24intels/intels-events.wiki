@@ -65,7 +65,7 @@
       - [x] User can add/update profile picture for personalized experience
       - [x] All changes reflected on database
       - [x] Take a photo in create profile did not work
-      - [] Phone number should be optional when signing up/creating profile
+      - [x] Phone number should be optional when signing up/creating profile
       - [x] In edit profile, profile picture is too small 
 
 
