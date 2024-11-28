@@ -46,9 +46,9 @@
       - [X] Go through all xml files to ensure consistency in fonts, font sizes, button sizes, and placement of UI elements
       - [X] Fix event and facility deletion not working
       - [X] Move Create Facility page to when "Manage Events" is clicked for first time
-      -⁠ [] ⁠When you add an event, all fields must be mandatory
-      - [] Make all fields for facility mandatory except image 
-      - [] ⁠Remove toggle for note pref from event creation (what does it do?) 
+      -⁠ [X] ⁠When you add an event, all fields must be mandatory
+      - [X] Make all fields for facility mandatory except image 
+      - [] ⁠Remove toggle for notif pref from event creation 
       - [] When facility is deleted by admin, the corresponding events for that facility need to also automatically be deleted 
       - [] Event poster needs to be bigger for entrants to see
       - [] Profile deletion from admin does not work correctly due to profile document id saved as deviceID
@@ -65,7 +65,7 @@
       - [x] User can add/update profile picture for personalized experience
       - [x] All changes reflected on database
       - [] Take a photo in create profile did not work
-      - [] Phone number should be optional when signing up/ creating profile
+      - [] Phone number should be optional when signing up/creating profile
       - [] In edit profile, pfp is too small 
 
 
@@ -89,6 +89,6 @@
 
 
    - Kanishka
-      - Worked on Uml and started working on the user story "the admin can browse images(posters,profiles and all).
+      - Worked on Uml and started working on the user story "the admin can browse images(posters, profiles and all).
       - [] Geolocation should be per entrant and tie it to waitlisted_entrants maybe
       - [] Image browser for profile picture is cut off
