@@ -41,6 +41,9 @@
       - [X] Add facility tab in "Manage App" where admin can view all facility and click on a facility to view its details
       - [X] Add confirmation dialogs to confirm delete where applicable
       - [X] Go through all xml files to ensure consistency in fonts, font sizes, button sizes, and placement of UI elements
+      - [X] Fix event and facility deletion not working
+      - [X] Move Create Facility page to when "Manage Events" is clicked for first time
+      - [] Change date and time to calendar view
 
    - Dhanshri
       - [x] Show admin profile details when they select an entrant
