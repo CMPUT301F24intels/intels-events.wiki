@@ -1,1 +1,11 @@
-hi
+TA Notes on what to demo:
+- three actors 
+- already have event created/ existing 
+- created facility 
+- join waitlist done before, just join one on day of
+- demonstrate draw = show max attendees 
+- show cancelled, selected, final
+- go to admin
+- show deletion of events profile fac from admin
+- geolocation = who joined from where
+- two emulators 
