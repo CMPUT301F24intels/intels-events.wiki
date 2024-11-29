@@ -9,3 +9,7 @@ TA Notes on what to demo:
 - show deletion of events profile fac from admin
 - geolocation = who joined from where
 - two emulators 
+
+Edits to make to app:
+- Remove delete button, potentially replace with count of entrants in waitlist
+- Add progress bar when waiting for screens to load
