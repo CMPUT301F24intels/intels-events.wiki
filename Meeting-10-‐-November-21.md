@@ -46,7 +46,7 @@
       - [X] Go through all xml files to ensure consistency in fonts, font sizes, button sizes, and placement of UI elements
       - [X] Fix event and facility deletion not working
       - [X] Move Create Facility page to when "Manage Events" is clicked for first time
-      -⁠ [X] ⁠When you add an event, all fields must be mandatory
+      - [X] ⁠When you add an event, all fields must be mandatory
       - [X] Make all fields for facility mandatory except image 
       - [X] ⁠Remove toggle for notification pref from event creation 
       - [X] When facility is deleted by admin, the corresponding events for that facility need to also automatically be deleted 
