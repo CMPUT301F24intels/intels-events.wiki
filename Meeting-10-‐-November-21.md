@@ -50,11 +50,13 @@
       - [X] Make all fields for facility mandatory except image 
       - [X] ⁠Remove toggle for notification pref from event creation 
       - [X] When facility is deleted by admin, the corresponding events for that facility need to also automatically be deleted 
-      - [] Event poster needs to be bigger for entrants to see
       - [X] Profile deletion from admin does not work correctly due to profile document id saved as deviceID
       - [X] Profile deletion does not result in deleting profile picture from storage 
       - [X] Change all toggle switches background to transparent 
       - [X] Get the facility name automatically from the device ID and display it for the event details for the event created
+      - [] Event poster needs to be bigger for entrants to see
+      - [] Add progress bar at loading screens
+      - [] Change trash can to i with waiting list count
 
 
    - Dhanshri
