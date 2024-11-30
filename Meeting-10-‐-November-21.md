@@ -84,8 +84,8 @@
           - In final list page entrant it will show the profile of entrant who accepted to join the specific event in notification tab
       - [x] Fix the User Story 02.06.02 (see a list of all the cancelled entrants)
           - In cancel list page it will show the profile of entrant who declined to join the specific event in notification tab
-      - [] Date/time for event creation needs to be chosen from calendar
-      - [] Remove the chair from lottery success screen to something more standard 
+      - [x] Date/time for event creation needs to be chosen from calendar
+      - [x] Remove the chair from lottery success screen to something more standard 
 
 
    - Het
