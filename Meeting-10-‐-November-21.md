@@ -57,7 +57,7 @@
       - [] Event poster needs to be bigger for entrants to see
       - [] Add progress bar at loading screens
       - [] Change trash can to i with waiting list count
-      - [] Make event name unchangeable when creating
+      - [X] Make event name unchangeable when creating
 
 
    - Dhanshri
