@@ -54,7 +54,7 @@
       - [X] Profile deletion does not result in deleting profile picture from storage 
       - [X] Change all toggle switches background to transparent 
       - [X] Get the facility name automatically from the device ID and display it for the event details for the event created
-      - [] Event poster needs to be bigger for entrants to see
+      - [X] Event poster needs to be bigger for entrants to see
       - [] Add progress bar at loading screens
       - [] Change trash can to i with waiting list count
       - [X] Make event name unchangeable when creating
