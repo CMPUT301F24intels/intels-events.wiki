@@ -16,7 +16,7 @@
 
 # Sprint Plan for final tasks for everyone to complete:
 - Janan: Unit Tests
-- Aayushi: UML Diagram
+- Aayushi: UML Diagram, Javadocs for Methods
 - Dhanshri: JavaDocs and UI Tests
 - Het: Storyboard
 - Kanishka: Storyboard
