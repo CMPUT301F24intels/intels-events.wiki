@@ -15,8 +15,6 @@
 - Add progress bar when waiting for screens to load
 
 # Sprint Plan for final tasks for everyone to complete:
-- Janan: Unit Tests
-- Aayushi: UML Diagram, Javadocs for Methods
+- Janan: Unit Tests, Storyboard and UI
+- Aayushi: UML Diagram, Javadocs for Methods, Storyboard and UI
 - Dhanshri: JavaDocs and UI Tests
-- Het: Storyboard
-- Kanishka: Storyboard
