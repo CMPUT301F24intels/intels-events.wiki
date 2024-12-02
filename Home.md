@@ -38,3 +38,4 @@ Welcome to the intels-events wiki!
    - [Meeting 10](https://github.com/CMPUT301F24intels/intels-events/wiki/Meeting-10-%E2%80%90-November-21)
    - [Meeting 11](https://github.com/CMPUT301F24intels/intels-events/wiki/Meeting-11-%E2%80%90-November-28)
    - [Final UML Diagram](https://github.com/CMPUT301F24intels/intels-events/wiki/Final-UML)
+   - [Final Storyboard and UI](https://github.com/CMPUT301F24intels/intels-events/wiki/Final-Storyboard-and-UI)
