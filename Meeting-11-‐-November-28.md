@@ -13,3 +13,10 @@ TA Notes on what to demo:
 Edits to make to app:
 - Remove delete button, potentially replace with count of entrants in waitlist
 - Add progress bar when waiting for screens to load
+
+Final Tasks for Everyone to complete:
+- Janan: Unit Tests
+- Aayushi: UML Diagram
+- Dhanshri: JavaDocs and UI Tests
+- Het: Storyboard
+- Kanishka: Storyboard
