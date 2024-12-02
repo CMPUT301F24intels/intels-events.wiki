@@ -1,4 +1,4 @@
-TA Notes on what to demo:
+# TA Notes on what to demo:
 - three actors 
 - already have event created/ existing 
 - created facility 
@@ -10,11 +10,11 @@ TA Notes on what to demo:
 - geolocation = who joined from where
 - two emulators 
 
-Edits to make to app:
+# Edits to make to app:
 - Remove delete button, potentially replace with count of entrants in waitlist
 - Add progress bar when waiting for screens to load
 
-Final Tasks for Everyone to complete:
+# Sprint Plan for final tasks for everyone to complete:
 - Janan: Unit Tests
 - Aayushi: UML Diagram
 - Dhanshri: JavaDocs and UI Tests
